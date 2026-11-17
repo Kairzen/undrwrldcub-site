@@ -57,6 +57,19 @@
     "source_url": "https://playriftbound.com/en-us/news/announcements/riftbounds-2026-drawings"
   },
   {
+    "id": "2026-convergence-fest-side-events-on-sale",
+    "kind": "festival",
+    "title": "Convergence Fest side event tickets on sale",
+    "start_date": "2026-11-18",
+    "start_time_pt": "08:00",
+    "status": "confirmed",
+    "location": "Online (TIXR)",
+    "summary": "Side event entries for Convergence Fest open Nov 18 at 8 AM PT. You need an Attendee, TFT Competitor or Riftbound Competitor Pass and your Riot ID.",
+    "details": "Scheduled side events must be bought ahead; On Demand events can be bought any time, including during the show. Prize tickets from any side event redeem at the shared Prize Wall.",
+    "url": "https://convergencefest.riotgames.com/en-us/",
+    "source_url": "https://playriftbound.com/en-us/news/announcements/convergence-fest-side-events-and-the-encore-details/"
+  },
+  {
     "id": "2026-radiance-ban-list",
     "kind": "rules",
     "title": "Radiance ban list takes effect",
@@ -79,15 +92,28 @@
     "source_url": "https://playriftbound.com/en-us/news/announcements/riftbounds-2026-drawings"
   },
   {
+    "id": "2026-ionic-spark-promo",
+    "kind": "promo",
+    "title": "Convergence Fest at local stores: Ionic Spark promo",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-15",
+    "status": "confirmed",
+    "location": "Participating US game stores",
+    "summary": "Participating US stores hand out an exclusive Ionic Spark Battlefield promo while supplies last. Each store picks how: a demo, an in-store event or a Regional Championship viewing party.",
+    "details": "Ask your store how it is distributing the promo. Riot told stores not to tie it to purchases. Convergence Fest attendees can get it too.",
+    "url": "https://playriftbound.com/en-us/news/announcements/celebrate-convergence-fest-at-american-game-stores/",
+    "source_url": "https://playriftbound.com/en-us/news/announcements/celebrate-convergence-fest-at-american-game-stores/"
+  },
+  {
     "id": "2026-convergence-fest",
     "kind": "festival",
     "title": "Convergence Fest",
     "start_date": "2026-12-11",
     "end_date": "2026-12-13",
     "status": "confirmed",
-    "location": "Las Vegas, NV",
+    "location": "Las Vegas Convention Center, Las Vegas, NV",
     "summary": "Riot's Riftbound + TFT festival with the NA Regional Championship (invite-only), side events, free play and the first Legacy previews.",
-    "details": "Three-day GA passes include a commemorative Riftbound card. K/DA Couture Collection sold on-site.",
+    "details": "Three-day GA passes include a commemorative Riftbound card and the Ionic Spark Battlefield promo is available on-site. Side event entries go on sale Nov 18 at 8 AM PT via TIXR (Attendee or Competitor Pass plus Riot ID required) and earn tickets for a shared TFT/Riftbound Prize Wall. The Encore, a DJ Sona after-party, follows on Dec 13 at AREA15. K/DA Couture Collection sold on-site.",
     "url": "https://convergencefest.riotgames.com/en-us/",
     "source_url": "https://convergencefest.riotgames.com/en-us/"
   },
