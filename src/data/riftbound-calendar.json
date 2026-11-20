@@ -51,10 +51,12 @@
     "id": "2026-t1-worlds-results",
     "kind": "drawing_results",
     "title": "T1 + Worlds drawings: first selection emails",
-    "start_date": "2026-11-17",
-    "status": "confirmed",
-    "summary": "Check inbox and spam for riotgames.com mail. 24 hours to buy; unclaimed slots are redrawn.",
-    "source_url": "https://playriftbound.com/en-us/news/announcements/riftbounds-2026-drawings"
+    "start_date": "2026-11-18",
+    "status": "reported",
+    "summary": "First selection emails slipped a day, to Nov 18 from 8 AM PT. Check inbox and spam for riotgames.com mail. 24 hours to buy; unclaimed slots are redrawn.",
+    "source_url": "https://riftbound.zone/en/",
+    "start_time_pt": "08:00",
+    "url": "https://playriftbound.com/en-us/news/announcements/riftbounds-2026-drawings"
   },
   {
     "id": "2026-convergence-fest-side-events-on-sale",
@@ -65,7 +67,7 @@
     "status": "confirmed",
     "location": "Online (TIXR)",
     "summary": "Side event entries for Convergence Fest open Nov 18 at 8 AM PT. You need an Attendee, TFT Competitor or Riftbound Competitor Pass and your Riot ID.",
-    "details": "Scheduled side events must be bought ahead; On Demand events can be bought any time, including during the show. Prize tickets from any side event redeem at the shared Prize Wall.",
+    "details": "Sales paused shortly after opening over a bug blocking transferred passes, then resumed Nov 19 at 9 AM PT; transferred passes now show side events under Add-ons in the Tixr wallet. Scheduled side events must be bought ahead; On Demand events can be bought any time, including during the show. Prize tickets from any side event redeem at the shared Prize Wall.",
     "url": "https://convergencefest.riotgames.com/en-us/",
     "source_url": "https://playriftbound.com/en-us/news/announcements/convergence-fest-side-events-and-the-encore-details/"
   },
@@ -113,7 +115,7 @@
     "status": "confirmed",
     "location": "Las Vegas Convention Center, Las Vegas, NV",
     "summary": "Riot's Riftbound + TFT festival with the NA Regional Championship (invite-only), side events, free play and the first Legacy previews.",
-    "details": "Three-day GA passes include a commemorative Riftbound card and the Ionic Spark Battlefield promo is available on-site. Side event entries go on sale Nov 18 at 8 AM PT via TIXR (Attendee or Competitor Pass plus Riot ID required) and earn tickets for a shared TFT/Riftbound Prize Wall. The Encore, a DJ Sona after-party, follows on Dec 13 at AREA15. K/DA Couture Collection sold on-site.",
+    "details": "Three-day GA passes include a commemorative Riftbound card and the Ionic Spark Battlefield promo is available on-site. Side event entries are on sale via TIXR (Attendee or Competitor Pass plus Riot ID required; sales reopened Nov 19 after a one-day pause) and earn tickets for a shared TFT/Riftbound Prize Wall. Reported: the 11-round Standard Rebound winner takes a sandstorm Ekko, Revolutionary promo, and Plated Legends cost 40 tickets on the wall. The Encore, a DJ Sona after-party, follows on Dec 13 at AREA15. K/DA Couture Collection sold on-site.",
     "url": "https://convergencefest.riotgames.com/en-us/",
     "source_url": "https://convergencefest.riotgames.com/en-us/"
   },
