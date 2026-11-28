@@ -1,5 +1,9 @@
 # undrwrldcub.com -- Claude instructions
 
+**Under reconstruction since 2026-11-28.** Every URL shows the placeholder `src/components/Reconstruction.astro`
+(home and 404). The previous pages and retailer images are in git at the tag `pre-reconstruction`. The Riftbound
+data files and the D1 workflow are untouched and keep running.
+
 Wess's personal landing site, live at https://undrwrldcub.com. Astro, static, built on the undrwrldcub
 platform (`@undrwrldcub/brand`, pinned in package.json). Each hobby on the landing page may get its own site
 repo later; they all share the platform baseline.
@@ -34,7 +38,6 @@ npm run build      # -> dist/
 - Commit as Wes Sanford <undrwrldcub@gmail.com> (set in this clone's git config).
 
 ## Layout
-- `src/pages/` home, pathfinder, riftbound, lorcana, workshop, parks
+- `src/pages/` placeholder home and 404 (old pages: tag `pre-reconstruction`)
 - `src/layouts/Base.astro` shared layout
-- `public/riftbound/` retailer images
 - `wrangler.jsonc` Worker config (static assets from `./dist`)
